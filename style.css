@@ -40,6 +40,12 @@
       font-size: 16px;
     }
     
+  .nav-list a.active {
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+    font-weight: bold;
+  }
+
     .socials {
       display: flex;
       gap: 30px;
@@ -323,7 +329,7 @@
       width: 100%;
     }
     
-    /* это с шефом */
+    /* это с шефом 4 секция */
     
     .chef {
       display: flex;
@@ -367,7 +373,7 @@
       display: block;
     }
     
-    /*----------------------------------------------------------------------------------------*/
+    /*--------------------------------------5 секция посты инст--------------------------------------------------*/
 
     .instagram-posts{
       background: linear-gradient(to bottom, #ffffff, #e7fafe);
@@ -430,7 +436,7 @@
       
     }
     
-    /*------------------------------------------------------------------------------------------*/
+    /*-------------------------------------------6 секция меню-----------------------------------------------*/
     
     .menu-photo{
       
@@ -486,7 +492,7 @@
 
     }
 
-    /*--------------------------------------------------------------------------------------------------*/
+    /*------------------------------------------имэл заполнять--------------------------------------------------------*/
     .subscribe {
         width: 1200px;
         min-height: 350px;
@@ -549,7 +555,7 @@
         border-radius: 15px;
         cursor: pointer;
     }
-    /*-------------------------------------------*/
+    /*-----------------конец--------------------------*/
     .footer {
         width: 1200px;
         margin: 100px auto 40px;
@@ -610,7 +616,7 @@
         font-size: 18px;
     }
 
-    /* Это уже второе */
+    /* Это уже вторая страница */
 
     .recipe-details{
       width: 1200px;
@@ -732,7 +738,7 @@
   line-height: 1.8;
   color: gray;
 }
-/*--------------------------------------------------2 section----------------------------------------------------------*/
+/*--------------------------------------------------2 section ингредиент----------------------------------------------------------*/
 .ingredients{
   display: flex;
   gap: 60px;
@@ -823,7 +829,7 @@
     display: block;
 }
 
-/*----------------------3 ыусешщт------------------------------------------------*/
+/*----------------------3 секция Directions------------------------------------------------*/
 .directions {
   width: 1200px;
   margin:100px auto;
@@ -886,7 +892,7 @@
     margin-bottom: 30px;
 }
 
-/*------------------------------------4 section--------------------------*/
+/*------------------------------------4 section напроти Other Recipe--------------------------*/
 .related-recipes {
     width: 1200px;
     margin: 100px auto;
@@ -903,7 +909,7 @@
 
 
 
-/* Blog page */
+/* ---------------это 3 страница-------------------------------------------------- */
 
 .blog {
     width: 1200px;
@@ -1049,6 +1055,243 @@
     background-color: black;
     color: white;
 }
+
+
+/*----------------------------- Contact страница это 4 страница------------------------------------ */
+
+.contact-title {
+    width: 1200px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.contact-title h1 {
+    font-size: 50px;
+    font-weight: 600;
+}
+
+
+.contact-content {
+    width: 1200px;
+    margin: 60px auto 100px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.contact-image {
+    width: 35%;
+}
+
+.contact-form {
+    width: 65%;
+}
+
+.contact-image img {
+    width: 100%;
+    display: block;
+    border-radius: 20px;
+}
+
+.contact-form {
+    width: 60%;
+}
+
+.form-row {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.form-group label {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.form-group input,
+.form-group select {
+    height: 60px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 0 20px;
+    font-size: 14px;
+}
+
+.message-group {
+    margin-bottom: 25px;
+}
+
+.message-group textarea {
+    height: 180px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.contact-submit {
+    width: 1200px;
+    margin: -50px auto 100px;
+    display: flex;
+    justify-content: center;
+    padding-right: 100px;
+}
+
+.contact-submit button {
+    
+    background-color: black;
+    color: white;
+    padding: 20px 55px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+/* --------------------------------ABOUT  это 5 страница ------------------------- */
+
+.about-hero {
+    width: 1200px;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.about-hero p {
+    font-size: 18px;
+    color: #777;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.about-hero img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.about-story {
+    width: 1200px;
+    margin: 100px auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.story-text {
+    width: 50%;
+}
+
+.story-text h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.story-text p {
+    color: #777;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.story-image {
+    width: 50%;
+}
+
+.story-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.about-features {
+    width: 1200px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+.about-features h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+}
+
+.features-list {
+    display: flex;
+    gap: 25px;
+}
+
+.feature {
+    flex: 1;
+    background-color: #e7f9fd;
+    padding: 35px 25px;
+    border-radius: 20px;
+}
+
+.feature h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    color: #777;
+    line-height: 1.7;
+}
+
+.about-join {
+    width: 1100px;
+    margin: 100px auto;
+    padding: 60px;
+    background-color: #e7f9fd;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.about-join h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about-join p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.about-join a {
+    display: inline-block;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+    padding: 18px 35px;
+    border-radius: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
